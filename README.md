@@ -78,20 +78,54 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+__
+## Prints da configuração e das conversas
+
+![Configuração do DIO Agent no Termux](Configurar%20Termux.jpg)
+
+![Pergunta 1 ao DIO Agent](Pergunta_1_Termux.jpg)
+
+![Pergunta 2 ao DIO Agent](Pergunta_2_Termux.jpg)
+
+![Pergunta 3 ao DIO Agent](Pergunta_3.jpg)
+
+![Pergunta 4 ao DIO Agent](Pergunta_4_Termux.jpg)
+
+![Pergunta 5 ao DIO Agent](Pergunta_5_Termux.jpg)
+
+![Pergunta 6 ao DIO Agent](Pergunta_6_Termux.jpg)
 
 ### Estudar
 
-_Cole o print da explicação._
+![Pergunta 2 ao DIO Agent](Pergunta_2_Termux.jpg)
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+![Pergunta 3 ao DIO Agent](Pergunta_3.jpg)
 
 ### Planejar
+![Pergunta 4 ao DIO Agent](Pergunta_4_Termux.jpg)
 
-_Cole o print do seu plano de estudos._
+![Pergunta 5 ao DIO Agent](Pergunta_5_Termux.jpg)
+
+![Pergunta 6 ao DIO Agent](Pergunta_6_Termux.jpg)
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+## Minha experiência configurando o DIO Agent
+
+Esta foi minha **primeira experiência configurando um agente de IA**. Fiz todo o processo pelo celular, usando o **Termux no Android**, com o **Codex** como harness.
+
+Baixei o repositório do DIO Agent em ZIP, extraí a pasta no Termux e abri o Codex dentro dela. O agente leu o arquivo `AGENTS.md` automaticamente e já se apresentou como meu mentor de estudos da DIO, sem nenhuma configuração adicional.
+
+Para testar, usei os modelos de prompt do guia:
+
+- Pedi um **plano de estudos** para o Bootcamp CI&T – Jornada GenAI;
+- Pedi a **explicação de conceitos** (laço de repetição, CLI, SaaS e Markdown);
+- Pedi ajuda para **destravar um desafio** de Java;
+- Pedi orientação sobre o **caminho AI Builder**.
+
+O agente respondeu usando as skills certas em cada caso, com fontes citadas quando pesquisou na web.
+
+> A maior lição foi entender que um agente de IA não é só um chatbot: ele é definido por arquivos de instrução, personalidade e skills, e o harness é o programa que executa tudo isso. Mesmo sendo iniciante e trabalhando só pelo celular, consegui configurar e usar o agente em poucos minutos.
+
